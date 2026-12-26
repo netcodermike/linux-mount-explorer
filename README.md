@@ -67,3 +67,7 @@ Use the exact platform/toolchain above. Preserve originals and use synthetic fix
 Read [contributing](CONTRIBUTING.md) before changing the app, and [security/privacy](SECURITY.md) before supplying private data. Use synthetic fixtures for tests. No telemetry, paid API key, or account is required by the app itself. Dependencies, when present, are stated in Requirements.
 
 [MIT license](LICENSE), copyright 2026 netcodermike.
+
+## --read-only
+
+Explore Linux mount paths, parent IDs and filesystems. Isolate read-only mounts within a path selection.
